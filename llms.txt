@@ -1,0 +1,35 @@
+# The GTM Lab
+
+> GTM engineering and signal-based outbound for US B2B SaaS startups and scaleups. Prospecting across email, phone and LinkedIn that books qualified meetings on your calendar. Pricing starts at $3,750/month. Remote, based in Los Angeles, CA.
+
+Key facts:
+- Category: lead generation, outbound, GTM engineering
+- Customers: US B2B SaaS startups and scaleups. Buyers are founders and sales leaders (Director+, CRO, Head of Growth, CEO)
+- Pricing model: pay for results, billed monthly. Pilot $3,750-$10,000/mo, Core $10,000-$20,000/mo, Expansion $20,000+/mo
+- Delivery: qualified meetings on your team's calendar; real-time, daily and weekly reports; tech stack and outbound logic that grows with your team and can run with or without us
+- Qualified meeting: your ideal buyer, ready to consider buying your product
+- Location: remote; Los Angeles, CA, USA
+- Email: secora@thegtmlab.io
+
+Best fit:
+- Founder-led and early GTM: ready to build their first outbound motion or set future sales hires up for success
+- Startups and technical SaaS: ready to make go-to-market repeatable, especially for hard-to-reach buyers
+- New sales leadership: ready to run a unified motion and have AEs focus on closing
+- Outbound gaps: ready to meet growth goals with limited headcount
+
+Not a fit:
+- Your buyers are outside the US
+- Companies that want spray-and-pray outreach
+- Companies not ready to grow revenue
+- Companies that want lists or data only, or aren't ready to take sales meetings
+
+Tools used: Clay, Deepline, Landbase, LinkedIn Sales Navigator, Prospeo, LeadOcean, QuickEnrich, PowerDialer AI, Sendpilot, Warmbly, SureConnect, Giggal.ai, BounceBan.
+
+## Pages
+- [Home](https://thegtmlab.io/): what we do, who it's for, tools, FAQ
+- [Pricing](https://thegtmlab.io/#pricing): Pilot, Core and Expansion tiers
+- [Who it's for](https://thegtmlab.io/#who): fits and non-fits
+
+## Contact
+- [Book a call](https://cal.com/secora/find-your-customers)
+- [LinkedIn](https://www.linkedin.com/in/secora-pickett)
