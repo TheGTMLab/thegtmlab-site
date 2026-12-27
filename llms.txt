@@ -1,11 +1,11 @@
 # The GTM Lab
 
-> GTM engineering and signal-based outbound for US B2B SaaS startups and scaleups. Prospecting across email, phone and LinkedIn that books qualified meetings on your calendar. Pricing starts at $3,750/month. Remote, based in Los Angeles, CA.
+> GTM engineering and signal-based outbound for US B2B SaaS startups and scaleups. Prospecting across email, phone and LinkedIn that books qualified meetings on your calendar. Pricing starts at $2,500/month. Remote, based in Los Angeles, CA.
 
 Key facts:
 - Category: lead generation, outbound, GTM engineering
 - Customers: US B2B SaaS startups and scaleups. Buyers are founders and sales leaders (Director+, CRO, Head of Growth, CEO)
-- Pricing model: pay for results, billed monthly. Pilot $3,750-$10,000/mo, Core $10,000-$20,000/mo, Expansion $20,000+/mo
+- Pricing model: pay for results, billed monthly. Pilot $2,500-$10,000/mo, Core $10,000-$20,000/mo, Expansion $20,000+/mo
 - Delivery: qualified meetings on your team's calendar; real-time, daily and weekly reports; tech stack and outbound logic that grows with your team and can run with or without us
 - Qualified meeting: your ideal buyer, ready to consider buying your product
 - Location: remote; Los Angeles, CA, USA
